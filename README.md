@@ -57,8 +57,11 @@ It’s being built as a **second brain for farmers** — helping them think in t
 
 ## 🧩 Status
 Frontend UI  ███████░░░ 70%
+
 Backend API  ███░░░░░░░ 20%
+
 AI Layer     ░░░░░░░░░░ 0%
+
 
 ---
 
